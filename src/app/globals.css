@@ -14,6 +14,8 @@ html,
 body {
   max-width: 100vw;
   overflow-x: hidden;
+  height: 100vh;
+  margin: 0;
 }
 
 body {
@@ -39,4 +41,10 @@ a {
   html {
     color-scheme: dark;
   }
+}
+.MuiPaper-root .MuiPaper-elevation{
+  background: transparent !important;
+}
+.MuiMenu-list {
+  background: rgba(91, 84, 84,01 ) !important;
 }
