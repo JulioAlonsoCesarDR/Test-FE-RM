@@ -1,10 +1,10 @@
-![Pantalla principal](./assets/screenshot.png)
 
 # Test RM
 
 Proyecto en **Next.js** que consume la API de Rick and Morty y utiliza **Material UI**, **Context**, **Jest, RTL** y **json-server** para simular datos locales.
 
 ---
+![Pantalla principal](./assets/screenshot.png)
 
 ## 🚀 Requisitos
 
